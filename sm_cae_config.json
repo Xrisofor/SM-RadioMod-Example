@@ -1,0 +1,8 @@
+{
+    "soundList": {
+        "Example_Luke_Bergs_Tropical_Soul_RadioMod": {
+            "path": "$CONTENT_DATA/Audio/Luke_Bergs_Tropical_Soul.ogg",
+            "is3D": true
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+   "allow_add_mods" : true,
+   "custom_icons" : true,
+   "dependencies" : null,
+   "description" : "",
+   "fileId" : 3477152989,
+   "localId" : "67d62d0e-8b40-47c9-aa61-eee910db3051",
+   "name" : "Custom Radio Example",
+   "type" : "Blocks and Parts",
+   "version" : 1
+}

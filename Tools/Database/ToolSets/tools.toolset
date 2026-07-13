@@ -1,0 +1,16 @@
+{
+   "toolList" : [
+      {
+         "name" : "tool_custom_music",
+         "previewRenderable" : "$GAME_DATA/Character/Char_Tools/char_connecttool_preview.rend",
+         "previewRotation": [1, 0, 0, 0, 0, -1, 0, 1, 0],
+         "script" : {
+            "class" : "CustomAudio",
+            "data" : {},
+            "file" : "$CONTENT_DATA/Scripts/CustomAudio.lua"
+         },
+         "showInInventory" : false,
+         "uuid" : "1cdf55e3-2544-49f4-85ef-6ebc0160be86"
+      }
+   ]
+}
