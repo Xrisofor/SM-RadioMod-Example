@@ -20,7 +20,7 @@ def main():
     parser.add_argument(
         "--extensions", "-e", 
         nargs="+", 
-        default=[".ogg", ".mp3", ".wav", ".flac"], 
+        default=[".ogg", ".mp3", ".wav", ".flac", ".m4a", ".wma"], 
         help="List of file extensions to scan"
     )
 
