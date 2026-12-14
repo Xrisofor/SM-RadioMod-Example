@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{b97eea81-af66-495e-85f1-964747c06ee7}">
+		<property name="name">
+			<value>drillbot</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{b6ae646d-9c9f-4ab8-93f9-539af410449a}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{d6a94873-dc13-4325-93f3-f36d46d3a326}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{97a15542-d7b0-4fbf-a345-b9301d527682}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{b6ae646d-9c9f-4ab8-93f9-539af410449a}">
+		<relationship name="effects">
+			<destination>{00621f93-3943-4166-b299-103601582f7b}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{d6a94873-dc13-4325-93f3-f36d46d3a326}" />
+	<object class="MixerBusFader" id="{00621f93-3943-4166-b299-103601582f7b}" />
+</objects>

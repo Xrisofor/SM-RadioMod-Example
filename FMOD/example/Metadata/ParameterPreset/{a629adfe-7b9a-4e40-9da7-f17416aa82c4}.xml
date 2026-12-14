@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{a629adfe-7b9a-4e40-9da7-f17416aa82c4}">
+		<property name="name">
+			<value>outfloatLipsync</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{6dc7cd9a-e9db-4228-a09d-78ac038e9577}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{6dc7cd9a-e9db-4228-a09d-78ac038e9577}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="seekSpeed">
+			<value>25</value>
+		</property>
+		<property name="seekSpeedDescending">
+			<value>4</value>
+		</property>
+		<property name="seekSpeedAsymmetric">
+			<value>true</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{9c46f78c-ff4c-4640-b2eb-91ddbe65e669}</destination>
+		</relationship>
+	</object>
+	<object class="SidechainModulator" id="{9c46f78c-ff4c-4640-b2eb-91ddbe65e669}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="amount">
+			<value>100</value>
+		</property>
+		<property name="attackTime">
+			<value>10</value>
+		</property>
+		<property name="releaseTime">
+			<value>80</value>
+		</property>
+		<property name="minimumThreshold">
+			<value>-31</value>
+		</property>
+		<relationship name="sidechains">
+			<destination>{05af4dcc-7859-46fd-a759-eb6b9c92171a}</destination>
+			<destination>{b41de4a3-bbef-4fb2-9426-149508f31e8d}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{87c577c8-f4b5-40ce-81db-41699e449ea7}">
+		<property name="name">
+			<value>dressbot</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{672f6192-0dac-4510-896b-297111ffe881}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{3d190e23-cd35-4796-a31d-f4cc67e8f71f}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{91c57839-598c-469d-83d9-cfa93c5088b3}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{672f6192-0dac-4510-896b-297111ffe881}">
+		<relationship name="effects">
+			<destination>{ab374449-d1ca-4d15-9ccd-217d328815df}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{3d190e23-cd35-4796-a31d-f4cc67e8f71f}" />
+	<object class="MixerBusFader" id="{ab374449-d1ca-4d15-9ccd-217d328815df}" />
+</objects>

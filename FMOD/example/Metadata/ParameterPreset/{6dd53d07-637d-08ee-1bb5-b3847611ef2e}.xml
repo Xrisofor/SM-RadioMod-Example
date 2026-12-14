@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{6dd53d07-637d-08ee-1bb5-b3847611ef2e}">
+		<property name="name">
+			<value>power</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{2dd1fba7-ebf7-4be9-ac16-703e849a2c8f}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{2dd1fba7-ebf7-4be9-ac16-703e849a2c8f}">
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

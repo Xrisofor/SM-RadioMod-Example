@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{cd9880ad-3fcb-4af0-ab07-f3e060806e6b}">
+		<property name="name">
+			<value>totebot</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{1eadd808-392b-4b8a-a64e-5b79d7481b1a}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{6ef4975b-2d8c-4092-8018-0de42a2123b7}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{97a15542-d7b0-4fbf-a345-b9301d527682}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{1eadd808-392b-4b8a-a64e-5b79d7481b1a}">
+		<relationship name="effects">
+			<destination>{d3ad0f67-cf96-418d-b215-e359747e46c4}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{6ef4975b-2d8c-4092-8018-0de42a2123b7}" />
+	<object class="MixerBusFader" id="{d3ad0f67-cf96-418d-b215-e359747e46c4}" />
+</objects>

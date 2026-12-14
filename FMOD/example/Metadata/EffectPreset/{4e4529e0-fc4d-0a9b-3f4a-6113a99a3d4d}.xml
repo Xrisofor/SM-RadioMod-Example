@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EffectPreset" id="{4e4529e0-fc4d-0a9b-3f4a-6113a99a3d4d}">
+		<property name="name">
+			<value>Send (6)</value>
+		</property>
+		<relationship name="folder">
+			<destination>{edae4d19-5b07-00b3-09fd-ff2d6fee5f96}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{7123e619-f369-4858-be9a-60e4a506e442}</destination>
+		</relationship>
+	</object>
+	<object class="MixerSend" id="{7123e619-f369-4858-be9a-60e4a506e442}">
+		<property name="level">
+			<value>-32</value>
+		</property>
+		<property name="inputFormat">
+			<value>0</value>
+		</property>
+		<relationship name="automators">
+			<destination>{d500189c-22bd-4cb9-9393-d9ef3f32e092}</destination>
+		</relationship>
+		<relationship name="mixerReturn">
+			<destination>{b06ac3ba-dfb7-4d39-aefb-ffd01f7514a2}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{d500189c-22bd-4cb9-9393-d9ef3f32e092}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>level</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{b179cfaf-d3e7-4da0-b2b9-b1e048a15b7b}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationCurve" id="{b179cfaf-d3e7-4da0-b2b9-b1e048a15b7b}">
+		<relationship name="parameter">
+			<destination>{4ae91238-bc8b-4683-9231-77034eb990cb}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{ed8125a9-863e-45be-971f-611042f7b1f8}</destination>
+			<destination>{2463b5e6-7150-4a71-8d09-afb00492ac63}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationPoint" id="{ed8125a9-863e-45be-971f-611042f7b1f8}">
+		<property name="position">
+			<value>200</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{2463b5e6-7150-4a71-8d09-afb00492ac63}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>-28.9999981</value>
+		</property>
+		<property name="curveShape">
+			<value>0.448572874</value>
+		</property>
+	</object>
+</objects>

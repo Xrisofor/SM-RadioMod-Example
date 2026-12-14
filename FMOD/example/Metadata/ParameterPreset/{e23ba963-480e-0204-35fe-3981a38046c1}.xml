@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="ParameterPreset" id="{e23ba963-480e-0204-35fe-3981a38046c1}">
+		<property name="name">
+			<value>Event Orientation</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{a23f6fc3-c084-4103-825d-fa3b510b8560}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{a23f6fc3-c084-4103-825d-fa3b510b8560}">
+		<property name="parameterType">
+			<value>7</value>
+		</property>
+		<property name="minimum">
+			<value>-180</value>
+		</property>
+		<property name="maximum">
+			<value>180</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

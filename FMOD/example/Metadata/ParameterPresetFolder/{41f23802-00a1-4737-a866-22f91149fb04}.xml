@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{41f23802-00a1-4737-a866-22f91149fb04}">
+        <property name="name">
+            <value>spudgun</value>
+        </property>
+        <relationship name="folder">
+            <destination>{a8acf8aa-500d-4e96-bca9-b642369377be}</destination>
+        </relationship>
+    </object>
+</objects>

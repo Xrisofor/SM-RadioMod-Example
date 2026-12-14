@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{e5733926-69dc-4d1e-9c62-6b8cf692c382}">
+        <property name="name">
+            <value>horns</value>
+        </property>
+        <relationship name="folder">
+            <destination>{7202d619-a42e-409f-9fab-5d5c36c1ab17}</destination>
+        </relationship>
+    </object>
+</objects>

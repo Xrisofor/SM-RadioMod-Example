@@ -1,14 +1,12 @@
 {
    "Example_Playlist_Luke_Bergs_Tropical_Soul" : {
-      "parameterList": {
-         "CAE_Volume": 1.0,
-         "CAE_Position": 0.0
-      },
       "effectList" : [
          {
-            "name" : "Example_Luke_Bergs_Tropical_Soul_RadioMod",
-            "type" : "audio",
-            "parameters": [ "CAE_Volume", "CAE_Position" ]
+           "audio" :
+				[
+					"event:/music/luke_bergs_tropical_soul"
+				],
+				"type" : "audio"
          }
       ]
    }

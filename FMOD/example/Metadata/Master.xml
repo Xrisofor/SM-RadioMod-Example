@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerMaster" id="{7cf375eb-5889-4b9b-b2bd-2aa433ad4d2c}">
+		<property name="name">
+			<value>Master Bus</value>
+		</property>
+		<relationship name="automators">
+			<destination>{beb2ab4c-a2ff-4003-bff1-b18e80a2a755}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{82f93458-874c-4256-9441-86bed4d43906}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{e69d7d70-3556-4acc-82c7-7a2570046f97}</destination>
+		</relationship>
+		<relationship name="mixer">
+			<destination>{67e50948-85ce-46b8-a939-c1b1466624d4}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{beb2ab4c-a2ff-4003-bff1-b18e80a2a755}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>volume</value>
+		</property>
+	</object>
+	<object class="MixerBusEffectChain" id="{82f93458-874c-4256-9441-86bed4d43906}">
+		<relationship name="effects">
+			<destination>{4902d5a9-fe27-4e44-8650-4f9414c8ebc9}</destination>
+			<destination>{4e34d964-94e9-4f3f-a34e-dc4eac67556e}</destination>
+			<destination>{8be12274-5a95-4b11-93d3-b5633130b022}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{e69d7d70-3556-4acc-82c7-7a2570046f97}">
+		<property name="overridingOutputFormat">
+			<value>2</value>
+		</property>
+	</object>
+	<object class="MixerBusFader" id="{4902d5a9-fe27-4e44-8650-4f9414c8ebc9}" />
+	<object class="LimiterEffect" id="{4e34d964-94e9-4f3f-a34e-dc4eac67556e}">
+		<property name="ceiling">
+			<value>-1</value>
+		</property>
+		<property name="release">
+			<value>1</value>
+		</property>
+	</object>
+	<object class="LoudnessMeter" id="{8be12274-5a95-4b11-93d3-b5633130b022}">
+		<property name="loudnessTarget">
+			<value>-18</value>
+		</property>
+	</object>
+</objects>

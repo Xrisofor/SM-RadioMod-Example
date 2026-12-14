@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{b2ec7ed6-37d0-471a-8ef5-c9f24070cd10}">
+		<property name="name">
+			<value>voxelType</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{e9051235-0e8a-4d47-9a66-367ae83e4a9d}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{e9051235-0e8a-4d47-9a66-367ae83e4a9d}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>7</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>clay</value>
+			<value>dirt</value>
+			<value>rock</value>
+			<value>hardrock</value>
+			<value>powerwash</value>
+			<value>trash</value>
+			<value>bedrock</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

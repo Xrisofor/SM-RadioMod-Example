@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="SnapshotGroup" id="{b64a557b-97a9-4afe-ba38-3049f70322ab}">
+		<property name="name">
+			<value>reverb</value>
+		</property>
+		<relationship name="folder">
+			<destination>{c8b7f6ae-b1ae-419a-91a2-4a0fcd60751b}</destination>
+		</relationship>
+		<relationship name="items">
+			<destination>{433ebb9b-fe78-4d09-ad9b-d607e3dffc95}</destination>
+			<destination>{82ea962c-9b51-47fc-8bbc-b1eeb8ed5b62}</destination>
+			<destination>{e4308a9d-4d3c-4bda-aa66-662365b28c43}</destination>
+			<destination>{6ffff310-5542-41d1-9ccc-f4151635446f}</destination>
+			<destination>{cbc0d7cc-ddf4-4f54-998a-0978e61766f9}</destination>
+			<destination>{3e090f21-a9ab-4b79-895d-f7e1416e3f14}</destination>
+			<destination>{fab52070-4ed1-4b6b-81e8-77f34446d960}</destination>
+		</relationship>
+	</object>
+</objects>

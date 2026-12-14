@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{c383cc06-4be0-4d63-b709-c17263cabf77}">
+        <property name="name">
+            <value>brake</value>
+        </property>
+        <relationship name="folder">
+            <destination>{7202d619-a42e-409f-9fab-5d5c36c1ab17}</destination>
+        </relationship>
+    </object>
+</objects>

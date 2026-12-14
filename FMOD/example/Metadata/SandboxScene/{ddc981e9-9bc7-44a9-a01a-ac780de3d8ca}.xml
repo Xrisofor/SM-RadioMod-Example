@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="SandboxScene" id="{ddc981e9-9bc7-44a9-a01a-ac780de3d8ca}">
+		<property name="name">
+			<value>New Scene 3</value>
+		</property>
+		<relationship name="folder">
+			<destination>{f152c96f-e920-4192-84bc-1a9eebaee862}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{09c7002f-3234-4867-ad74-827d96040930}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{a9589c54-c5ac-4553-93b1-c264fa8c90bb}</destination>
+		</relationship>
+		<relationship name="sandboxParameters">
+			<destination>{7cbb0b8d-b27b-4add-ac22-3e8a74ebc658}</destination>
+		</relationship>
+		<relationship name="emitters">
+			<destination>{d84d6ab8-7fb0-4233-9aed-939aa9e13d43}</destination>
+			<destination>{09797f4e-8c2c-402c-9724-be4e9bc25409}</destination>
+		</relationship>
+	</object>
+	<object class="MarkerTrack" id="{09c7002f-3234-4867-ad74-827d96040930}" />
+	<object class="Timeline" id="{a9589c54-c5ac-4553-93b1-c264fa8c90bb}" />
+	<object class="SandboxParameter" id="{7cbb0b8d-b27b-4add-ac22-3e8a74ebc658}">
+		<property name="parameterValue">
+			<value>7</value>
+		</property>
+		<relationship name="parameter">
+			<destination>{55361739-0731-491d-80f7-71aa4886aa2f}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{d84d6ab8-7fb0-4233-9aed-939aa9e13d43}">
+		<property name="positionX">
+			<value>1.37499988</value>
+		</property>
+		<property name="positionZ">
+			<value>0.025000019</value>
+		</property>
+		<property name="rotationY">
+			<value>-81.0429077</value>
+		</property>
+		<relationship name="event">
+			<destination>{5235abe4-0faf-4d47-be6a-0a6ba4217579}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{09797f4e-8c2c-402c-9724-be4e9bc25409}">
+		<property name="positionX">
+			<value>-1.30000007</value>
+		</property>
+		<property name="positionZ">
+			<value>1.05000007</value>
+		</property>
+		<property name="rotationY">
+			<value>-89.526001</value>
+		</property>
+		<relationship name="event">
+			<destination>{1790a252-a664-426d-acd6-90168baf02ae}</destination>
+		</relationship>
+	</object>
+</objects>

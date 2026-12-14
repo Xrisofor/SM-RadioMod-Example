@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{db3fa2e4-5351-4e80-8126-2926b694919a}">
+		<property name="name">
+			<value>gas</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{1ccc7258-5f89-485d-bbcd-0a194b6d0b73}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{1ccc7258-5f89-485d-bbcd-0a194b6d0b73}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

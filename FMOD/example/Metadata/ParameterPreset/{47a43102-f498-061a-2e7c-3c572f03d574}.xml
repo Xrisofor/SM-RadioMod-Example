@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{47a43102-f498-061a-2e7c-3c572f03d574}">
+		<property name="name">
+			<value>velocity</value>
+		</property>
+		<relationship name="folder">
+			<destination>{81b58cbb-a525-4516-8f74-6195630e71ea}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{07a0f7a2-7c12-451d-99df-ffeddd8816d5}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{07a0f7a2-7c12-451d-99df-ffeddd8816d5}">
+		<property name="maximum">
+			<value>100</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{a7edd2db-f275-44cb-8155-e7d9f44cbdd9}</destination>
+		</relationship>
+	</object>
+	<object class="SidechainModulator" id="{a7edd2db-f275-44cb-8155-e7d9f44cbdd9}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+	</object>
+</objects>

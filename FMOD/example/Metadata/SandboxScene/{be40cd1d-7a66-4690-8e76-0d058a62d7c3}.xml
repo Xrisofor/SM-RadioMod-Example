@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="SandboxScene" id="{be40cd1d-7a66-4690-8e76-0d058a62d7c3}">
+		<property name="name">
+			<value>New Scene 4</value>
+		</property>
+		<relationship name="folder">
+			<destination>{f152c96f-e920-4192-84bc-1a9eebaee862}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{0235eca1-0d23-4ad7-ae38-eabb67cd9d09}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{822806a3-d7ed-41e5-87f3-581781decc5f}</destination>
+		</relationship>
+		<relationship name="sandboxParameters">
+			<destination>{2cec44ad-c4cd-459a-9c8c-8986385bb6c6}</destination>
+		</relationship>
+		<relationship name="emitters">
+			<destination>{cddba208-8d06-4902-a32b-6ae32f427f28}</destination>
+			<destination>{8244e80f-2b14-4e5f-9fe4-3102d8e77e92}</destination>
+		</relationship>
+	</object>
+	<object class="MarkerTrack" id="{0235eca1-0d23-4ad7-ae38-eabb67cd9d09}" />
+	<object class="Timeline" id="{822806a3-d7ed-41e5-87f3-581781decc5f}" />
+	<object class="SandboxParameter" id="{2cec44ad-c4cd-459a-9c8c-8986385bb6c6}">
+		<property name="parameterValue">
+			<value>7</value>
+		</property>
+		<relationship name="parameter">
+			<destination>{55361739-0731-491d-80f7-71aa4886aa2f}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{cddba208-8d06-4902-a32b-6ae32f427f28}">
+		<property name="positionX">
+			<value>-0.349999994</value>
+		</property>
+		<property name="positionZ">
+			<value>0.324999988</value>
+		</property>
+		<property name="rotationY">
+			<value>2.89948988</value>
+		</property>
+		<relationship name="event">
+			<destination>{5235abe4-0faf-4d47-be6a-0a6ba4217579}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{8244e80f-2b14-4e5f-9fe4-3102d8e77e92}">
+		<property name="positionX">
+			<value>1.02499998</value>
+		</property>
+		<property name="positionZ">
+			<value>1.25</value>
+		</property>
+		<relationship name="event">
+			<destination>{1790a252-a664-426d-acd6-90168baf02ae}</destination>
+		</relationship>
+	</object>
+</objects>

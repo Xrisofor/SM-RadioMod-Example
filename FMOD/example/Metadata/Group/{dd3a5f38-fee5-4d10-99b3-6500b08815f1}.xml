@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{dd3a5f38-fee5-4d10-99b3-6500b08815f1}">
+		<property name="name">
+			<value>npcWorld</value>
+		</property>
+		<relationship name="masters">
+			<destination>{dcfc0a1d-4e5a-4730-9df5-16cecdf15b50}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{ec1124f6-c1a0-404f-a159-a949088a8c6e}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{15d17357-33c9-497a-aac2-f220e24d8f0b}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{22f7eb68-9f94-4246-907e-6265ccd1b5db}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{ec1124f6-c1a0-404f-a159-a949088a8c6e}">
+		<relationship name="effects">
+			<destination>{55e30fa1-13c8-4153-acdc-5d892a402edf}</destination>
+			<destination>{63b110ce-ce46-4b75-8742-980d13871067}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{15d17357-33c9-497a-aac2-f220e24d8f0b}" />
+	<object class="MixerBusFader" id="{55e30fa1-13c8-4153-acdc-5d892a402edf}" />
+	<object class="MixerSend" id="{63b110ce-ce46-4b75-8742-980d13871067}">
+		<property name="level">
+			<value>0</value>
+		</property>
+		<property name="inputFormat">
+			<value>0</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{b06ac3ba-dfb7-4d39-aefb-ffd01f7514a2}</destination>
+		</relationship>
+	</object>
+</objects>

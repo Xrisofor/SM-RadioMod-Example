@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{8929441a-c0e6-4eb3-98b8-f8ddacc81f47}">
+		<property name="name">
+			<value>dummy</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{64bb4246-84ea-47a6-b856-ba566284029b}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{64bb4246-84ea-47a6-b856-ba566284029b}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="automators">
+			<destination>{4066111c-03e9-4d05-aae7-9de45d6ada09}</destination>
+		</relationship>
+		<relationship name="modulators">
+			<destination>{dc790d21-1712-407f-b58e-cd7c9f4d3f5f}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{4066111c-03e9-4d05-aae7-9de45d6ada09}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>cursorPosition</value>
+		</property>
+	</object>
+	<object class="SidechainModulator" id="{dc790d21-1712-407f-b58e-cd7c9f4d3f5f}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="amount">
+			<value>100</value>
+		</property>
+		<property name="attackTime">
+			<value>13</value>
+		</property>
+		<property name="minimumThreshold">
+			<value>-80</value>
+		</property>
+		<property name="maximumThreshold">
+			<value>-68</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{9255cec2-6b16-476a-a9ae-14f30de34c50}">
+		<property name="volume">
+			<value>-9</value>
+		</property>
+		<property name="name">
+			<value>cablebot</value>
+		</property>
+		<property name="instanceStealing">
+			<value>3</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{06469a06-18ed-4270-b411-94daabd10dee}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{e7894fe0-6393-48c0-abb1-08b3a3faf5b5}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{97a15542-d7b0-4fbf-a345-b9301d527682}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{06469a06-18ed-4270-b411-94daabd10dee}">
+		<relationship name="effects">
+			<destination>{797aa717-e351-48b2-aa64-50400c38c8e3}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{e7894fe0-6393-48c0-abb1-08b3a3faf5b5}" />
+	<object class="MixerBusFader" id="{797aa717-e351-48b2-aa64-50400c38c8e3}" />
+</objects>

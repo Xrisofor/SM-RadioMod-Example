@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{527351ca-f3ae-4413-bdbf-2f3236d6ced8}">
+		<property name="name">
+			<value>haybot</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{a7eca0b0-7d07-4697-adba-d216302780d5}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{c7cf3c39-29a8-41a5-877e-b3a2cdcd63c3}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{97a15542-d7b0-4fbf-a345-b9301d527682}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{a7eca0b0-7d07-4697-adba-d216302780d5}">
+		<relationship name="effects">
+			<destination>{fc6fed37-9f5c-491f-9a31-315592e261b9}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{c7cf3c39-29a8-41a5-877e-b3a2cdcd63c3}" />
+	<object class="MixerBusFader" id="{fc6fed37-9f5c-491f-9a31-315592e261b9}" />
+</objects>

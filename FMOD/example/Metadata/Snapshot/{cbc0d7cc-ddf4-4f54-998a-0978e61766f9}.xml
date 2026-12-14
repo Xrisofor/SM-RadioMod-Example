@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Snapshot" id="{cbc0d7cc-ddf4-4f54-998a-0978e61766f9}">
+		<property name="name">
+			<value>small room</value>
+		</property>
+		<relationship name="mixer">
+			<destination>{67e50948-85ce-46b8-a939-c1b1466624d4}</destination>
+		</relationship>
+		<relationship name="automatableProperties">
+			<destination>{defe8447-f36d-4c04-b8ae-2e7e0e491151}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{0f2e6bb5-a7a5-493a-923f-673ad41f0a74}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{be82145e-3c72-48cb-a9d9-ebbc76d00fa3}</destination>
+		</relationship>
+		<relationship name="snapshotMasterTrack">
+			<destination>{4f151bd9-0908-4cb1-99e9-5abf8ab058ae}</destination>
+		</relationship>
+		<relationship name="snapshotProperties">
+			<destination>{53140760-df32-434c-8642-61d24aca678e}</destination>
+			<destination>{85edfff0-a560-4524-b54c-fec394242dbc}</destination>
+			<destination>{bf7955a5-f616-4ba3-9174-36b03329e8ab}</destination>
+			<destination>{fb1074da-bd5f-45d3-a0ed-586cdaa7ae53}</destination>
+			<destination>{4ba57e1d-efc7-46b9-a3cf-b1cbe442e355}</destination>
+			<destination>{794aa2fd-409b-4ee3-8a1a-ff3220b59227}</destination>
+			<destination>{46c9f3dc-5281-4df2-8ea0-ba5992adcb45}</destination>
+			<destination>{14d817d0-0d65-4f3c-9dc4-a2e228c998f1}</destination>
+			<destination>{d6fe2a8b-3436-47ce-8dc9-4fc54363ab95}</destination>
+			<destination>{8a9e8278-81c7-4a85-a5ae-38e2fea0793a}</destination>
+			<destination>{9994a276-548a-40c5-b078-4fd94a6e02d0}</destination>
+			<destination>{69f3eb82-d00d-4d72-ae3f-729632eb621d}</destination>
+			<destination>{61b8870d-912e-4573-8ed0-ff051fe55300}</destination>
+			<destination>{4d5f0ae6-852d-491d-bcd5-cfd31f79f1a0}</destination>
+			<destination>{aebd5089-e0df-424c-8162-84af69fca873}</destination>
+			<destination>{23c276c4-540d-44f2-a74b-44dc04c33bbc}</destination>
+		</relationship>
+		<relationship name="snapshotTracks">
+			<destination>{7f1eb81e-8f52-4ac7-85b1-053027db0bdc}</destination>
+			<destination>{ed1ec294-97a6-40f9-96f7-ff4a16d14995}</destination>
+			<destination>{627daa77-0625-465b-95c2-dc9361f0dbb9}</destination>
+		</relationship>
+	</object>
+	<object class="EventAutomatableProperties" id="{defe8447-f36d-4c04-b8ae-2e7e0e491151}" />
+	<object class="MarkerTrack" id="{0f2e6bb5-a7a5-493a-923f-673ad41f0a74}" />
+	<object class="Timeline" id="{be82145e-3c72-48cb-a9d9-ebbc76d00fa3}" />
+	<object class="SnapshotMasterTrack" id="{4f151bd9-0908-4cb1-99e9-5abf8ab058ae}" />
+	<object class="SnapshotProperty" id="{53140760-df32-434c-8642-61d24aca678e}">
+		<property name="propertyName">
+			<value>decayTime</value>
+		</property>
+		<property name="value">
+			<value>400</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{85edfff0-a560-4524-b54c-fec394242dbc}">
+		<property name="propertyName">
+			<value>earlyDelay</value>
+		</property>
+		<property name="value">
+			<value>2</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{bf7955a5-f616-4ba3-9174-36b03329e8ab}">
+		<property name="propertyName">
+			<value>lateDelay</value>
+		</property>
+		<property name="value">
+			<value>3</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{fb1074da-bd5f-45d3-a0ed-586cdaa7ae53}">
+		<property name="propertyName">
+			<value>HFReference</value>
+		</property>
+		<property name="value">
+			<value>5000</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{4ba57e1d-efc7-46b9-a3cf-b1cbe442e355}">
+		<property name="propertyName">
+			<value>HFDecayRatio</value>
+		</property>
+		<property name="value">
+			<value>83</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{794aa2fd-409b-4ee3-8a1a-ff3220b59227}">
+		<property name="propertyName">
+			<value>diffusion</value>
+		</property>
+		<property name="value">
+			<value>100</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{46c9f3dc-5281-4df2-8ea0-ba5992adcb45}">
+		<property name="propertyName">
+			<value>density</value>
+		</property>
+		<property name="value">
+			<value>100</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{14d817d0-0d65-4f3c-9dc4-a2e228c998f1}">
+		<property name="propertyName">
+			<value>lowShelfFrequency</value>
+		</property>
+		<property name="value">
+			<value>250</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{d6fe2a8b-3436-47ce-8dc9-4fc54363ab95}">
+		<property name="propertyName">
+			<value>lowShelfGain</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{8a9e8278-81c7-4a85-a5ae-38e2fea0793a}">
+		<property name="propertyName">
+			<value>highCut</value>
+		</property>
+		<property name="value">
+			<value>6050</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{9994a276-548a-40c5-b078-4fd94a6e02d0}">
+		<property name="propertyName">
+			<value>earlyLateMix</value>
+		</property>
+		<property name="value">
+			<value>88</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{69f3eb82-d00d-4d72-ae3f-729632eb621d}">
+		<property name="propertyName">
+			<value>wetLevel</value>
+		</property>
+		<property name="value">
+			<value>-9.39999962</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{61b8870d-912e-4573-8ed0-ff051fe55300}">
+		<property name="propertyName">
+			<value>dryLevel</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{559941ae-4515-4710-8405-f2e7c4a4fe11}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{4d5f0ae6-852d-491d-bcd5-cfd31f79f1a0}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>0.5</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{b06ac3ba-dfb7-4d39-aefb-ffd01f7514a2}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{aebd5089-e0df-424c-8162-84af69fca873}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{fb5a7307-9189-40ab-a3c7-eb438622e3ac}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotProperty" id="{23c276c4-540d-44f2-a74b-44dc04c33bbc}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>-2.5</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{32d80a7c-3604-4be7-add9-6c4ba152c0ec}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{7f1eb81e-8f52-4ac7-85b1-053027db0bdc}">
+		<relationship name="mixerStrip">
+			<destination>{b06ac3ba-dfb7-4d39-aefb-ffd01f7514a2}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{ed1ec294-97a6-40f9-96f7-ff4a16d14995}">
+		<relationship name="mixerStrip">
+			<destination>{fb5a7307-9189-40ab-a3c7-eb438622e3ac}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{627daa77-0625-465b-95c2-dc9361f0dbb9}">
+		<relationship name="mixerStrip">
+			<destination>{32d80a7c-3604-4be7-add9-6c4ba152c0ec}</destination>
+		</relationship>
+	</object>
+</objects>

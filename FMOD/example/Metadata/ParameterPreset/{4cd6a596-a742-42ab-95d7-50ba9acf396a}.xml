@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{4cd6a596-a742-42ab-95d7-50ba9acf396a}">
+		<property name="name">
+			<value>floatRoomWallFurthest</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{9bfc36df-7a58-48c4-ad23-81e7c61fea78}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{9bfc36df-7a58-48c4-ad23-81e7c61fea78}">
+		<property name="maximum">
+			<value>200</value>
+		</property>
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>200</value>
+		</property>
+		<property name="seekSpeedDescending">
+			<value>2</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

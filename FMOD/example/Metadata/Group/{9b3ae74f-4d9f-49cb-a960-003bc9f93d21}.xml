@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{9b3ae74f-4d9f-49cb-a960-003bc9f93d21}">
+		<property name="name">
+			<value>farmbot</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{f71a1501-8f04-4bab-a251-b926ed430b28}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{e534a556-ff15-4720-a0e7-fef5db777e96}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{97a15542-d7b0-4fbf-a345-b9301d527682}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{f71a1501-8f04-4bab-a251-b926ed430b28}">
+		<relationship name="effects">
+			<destination>{9b78ad81-db3a-4f80-a751-f8fc5923e82c}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{e534a556-ff15-4720-a0e7-fef5db777e96}" />
+	<object class="MixerBusFader" id="{9b78ad81-db3a-4f80-a751-f8fc5923e82c}" />
+</objects>

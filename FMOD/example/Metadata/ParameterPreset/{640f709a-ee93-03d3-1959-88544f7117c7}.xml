@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="ParameterPreset" id="{640f709a-ee93-03d3-1959-88544f7117c7}">
+		<property name="name">
+			<value>event</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{240bb63a-6619-40d4-aefa-4beebdfad466}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{240bb63a-6619-40d4-aefa-4beebdfad466}">
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

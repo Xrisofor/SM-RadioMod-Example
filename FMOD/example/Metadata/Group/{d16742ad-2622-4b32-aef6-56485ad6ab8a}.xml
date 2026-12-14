@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{d16742ad-2622-4b32-aef6-56485ad6ab8a}">
+		<property name="name">
+			<value>growlab</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{a19abacf-a5bb-4edf-aabf-ed8443a8950a}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{d9a35a59-ee7a-4748-8617-e8e64d615859}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{c2673894-9a4c-467e-93b5-6b30576b5f34}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{a19abacf-a5bb-4edf-aabf-ed8443a8950a}">
+		<relationship name="effects">
+			<destination>{36010a09-0b91-40e4-bf6e-e0705b560bb7}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{d9a35a59-ee7a-4748-8617-e8e64d615859}" />
+	<object class="MixerBusFader" id="{36010a09-0b91-40e4-bf6e-e0705b560bb7}" />
+</objects>

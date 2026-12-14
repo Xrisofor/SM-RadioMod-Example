@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{2e90e1b3-dcbd-425b-bd32-1095906cb120}">
+		<property name="name">
+			<value>raiddrop</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{6f66683b-a3a7-4ce3-a2f6-228a6c6e620b}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{6f4721e5-78cc-4d15-af5a-89459d2faf17}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{97a15542-d7b0-4fbf-a345-b9301d527682}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{6f66683b-a3a7-4ce3-a2f6-228a6c6e620b}">
+		<relationship name="effects">
+			<destination>{3b356c12-1e57-48d7-8f67-807c577635a3}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{6f4721e5-78cc-4d15-af5a-89459d2faf17}" />
+	<object class="MixerBusFader" id="{3b356c12-1e57-48d7-8f67-807c577635a3}" />
+</objects>

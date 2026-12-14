@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="SnapshotGroup" id="{76445b4c-d848-4f67-8c9f-cd81576661c6}">
+		<property name="name">
+			<value>menu</value>
+		</property>
+		<relationship name="folder">
+			<destination>{c8b7f6ae-b1ae-419a-91a2-4a0fcd60751b}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="EffectPresetFolder" id="{31e4aedf-6d80-412a-83be-a3b8d7c7b6eb}">
+		<property name="name">
+			<value>Effect chains</value>
+		</property>
+		<relationship name="folder">
+			<destination>{edae4d19-5b07-00b3-09fd-ff2d6fee5f96}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{a9d91c54-fe31-4579-9d48-74ea7b5bda98}">
+		<property name="name">
+			<value>cookbot</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{baa4cf09-b0c4-4433-b3ac-657f74d113a4}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{4a3ceadc-64d8-4444-91af-58365abd1575}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{91c57839-598c-469d-83d9-cfa93c5088b3}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{baa4cf09-b0c4-4433-b3ac-657f74d113a4}">
+		<relationship name="effects">
+			<destination>{8036edaa-1217-4c15-a069-e16f8066b2f6}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{4a3ceadc-64d8-4444-91af-58365abd1575}" />
+	<object class="MixerBusFader" id="{8036edaa-1217-4c15-a069-e16f8066b2f6}" />
+</objects>

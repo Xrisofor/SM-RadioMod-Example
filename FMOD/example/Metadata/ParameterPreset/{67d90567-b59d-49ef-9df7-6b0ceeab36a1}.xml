@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{67d90567-b59d-49ef-9df7-6b0ceeab36a1}">
+		<property name="name">
+			<value>velocity</value>
+		</property>
+		<relationship name="folder">
+			<destination>{ead92353-3936-4dbd-bd97-c6d99510a779}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{cb6a4c91-a5c0-4be6-912a-adab38f37d30}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{cb6a4c91-a5c0-4be6-912a-adab38f37d30}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="seekSpeed">
+			<value>3</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

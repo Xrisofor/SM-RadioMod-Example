@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{e266f5b7-ed0c-47aa-b459-7f89e8f75937}">
+		<property name="name">
+			<value>enviroment</value>
+		</property>
+		<property name="maxInstances">
+			<value>1</value>
+		</property>
+		<property name="instanceStealing">
+			<value>3</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{78a956a8-54c1-46af-aa8d-0ff6fc7061e5}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{2afbc925-4d4a-4961-8a77-f704cdc45c22}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{ac3252bd-c8be-42a0-be8b-3ce1d493c486}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{78a956a8-54c1-46af-aa8d-0ff6fc7061e5}">
+		<relationship name="effects">
+			<destination>{b2ed2dec-54e5-444e-86f7-441e2a868095}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{2afbc925-4d4a-4961-8a77-f704cdc45c22}">
+		<property name="overridingOutputFormat">
+			<value>1</value>
+		</property>
+	</object>
+	<object class="MixerBusFader" id="{b2ed2dec-54e5-444e-86f7-441e2a868095}" />
+</objects>

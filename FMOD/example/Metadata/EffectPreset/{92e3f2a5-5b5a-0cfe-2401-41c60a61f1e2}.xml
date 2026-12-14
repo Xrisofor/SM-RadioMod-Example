@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EffectPreset" id="{92e3f2a5-5b5a-0cfe-2401-41c60a61f1e2}">
+		<property name="name">
+			<value>FMOD Spatializer (7)</value>
+		</property>
+		<relationship name="folder">
+			<destination>{edae4d19-5b07-00b3-09fd-ff2d6fee5f96}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{ad853d5c-547e-4e3d-a5d1-403106fd28ed}</destination>
+		</relationship>
+	</object>
+	<object class="SpatialiserEffect" id="{ad853d5c-547e-4e3d-a5d1-403106fd28ed}">
+		<property name="distanceRolloffType">
+			<value>4</value>
+		</property>
+		<property name="minimumDistance">
+			<value>0</value>
+		</property>
+		<property name="maximumDistance">
+			<value>200</value>
+		</property>
+		<property name="overrideRange">
+			<value>true</value>
+		</property>
+		<property name="extentMode">
+			<value>1</value>
+		</property>
+		<property name="soundSize">
+			<value>0.449999988</value>
+		</property>
+		<property name="minimumExtent">
+			<value>360</value>
+		</property>
+		<relationship name="automators">
+			<destination>{78ea5baa-d3fa-4c4e-81d1-f7a96ebea605}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{78ea5baa-d3fa-4c4e-81d1-f7a96ebea605}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>minimumExtent</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{c079a937-f667-4799-b1ba-cd8c9aaa67a4}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationCurve" id="{c079a937-f667-4799-b1ba-cd8c9aaa67a4}">
+		<relationship name="parameter">
+			<destination>{4ae91238-bc8b-4683-9231-77034eb990cb}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{3b0d8d7c-fb50-4532-bb43-23dd29b69a6e}</destination>
+			<destination>{5e925510-b161-40cd-9f00-dcbefeb601a9}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationPoint" id="{3b0d8d7c-fb50-4532-bb43-23dd29b69a6e}">
+		<property name="position">
+			<value>2.5189999999999992</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.127105996</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{5e925510-b161-40cd-9f00-dcbefeb601a9}">
+		<property name="position">
+			<value>0.94800000000000006</value>
+		</property>
+		<property name="value">
+			<value>360</value>
+		</property>
+		<property name="curveShape">
+			<value>-1</value>
+		</property>
+	</object>
+</objects>

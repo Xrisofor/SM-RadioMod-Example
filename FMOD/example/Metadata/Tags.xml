@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MasterTagFolder" id="{fa6a51ab-eda3-4aed-bc65-89e65bbb3c24}">
+		<relationship name="items">
+			<destination>{56585d03-0ef4-4ea7-8147-f08a4ca3cc06}</destination>
+			<destination>{c1dbabd9-bcb6-427b-b130-ce8bd7668dc9}</destination>
+			<destination>{352a2882-5968-40a9-8ba3-9db122c13063}</destination>
+			<destination>{6c6a78c0-6ab5-4f47-8c8a-65fff6e0108e}</destination>
+			<destination>{bec8bc0b-c465-44d4-9343-f4027505e930}</destination>
+			<destination>{f33533b1-df91-47a9-9cdd-fbd10cdc72ad}</destination>
+			<destination>{19a94558-196e-4013-bdcb-140f4c38ae76}</destination>
+		</relationship>
+	</object>
+	<object class="Tag" id="{56585d03-0ef4-4ea7-8147-f08a4ca3cc06}">
+		<property name="name">
+			<value>footsteps</value>
+		</property>
+	</object>
+	<object class="Tag" id="{c1dbabd9-bcb6-427b-b130-ce8bd7668dc9}">
+		<property name="name">
+			<value>physics</value>
+		</property>
+	</object>
+	<object class="Tag" id="{352a2882-5968-40a9-8ba3-9db122c13063}">
+		<property name="name">
+			<value>vo</value>
+		</property>
+	</object>
+	<object class="Tag" id="{6c6a78c0-6ab5-4f47-8c8a-65fff6e0108e}">
+		<property name="name">
+			<value>not</value>
+		</property>
+	</object>
+	<object class="Tag" id="{bec8bc0b-c465-44d4-9343-f4027505e930}">
+		<property name="name">
+			<value>old</value>
+		</property>
+	</object>
+	<object class="Tag" id="{f33533b1-df91-47a9-9cdd-fbd10cdc72ad}">
+		<property name="name">
+			<value>Unused</value>
+		</property>
+	</object>
+	<object class="Tag" id="{19a94558-196e-4013-bdcb-140f4c38ae76}">
+		<property name="name">
+			<value>placeholder</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{687322ef-d56a-4684-bf0b-50722fef03e1}">
+        <property name="name">
+            <value>dust_rocket</value>
+        </property>
+        <relationship name="folder">
+            <destination>{61c83a49-a0df-4536-8d53-972e512e91cd}</destination>
+        </relationship>
+    </object>
+</objects>

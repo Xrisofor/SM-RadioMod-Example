@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{fb5a7307-9189-40ab-a3c7-eb438622e3ac}">
+		<property name="name">
+			<value>Effect</value>
+		</property>
+		<relationship name="masters">
+			<destination>{e4b00cd1-cb16-4b57-8954-d5b4ee99820a}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{a43ca7e3-64fb-41ec-bb9c-bdf860ddc953}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{7bd1492d-b376-493b-bb96-bccadfa1e018}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{7cf375eb-5889-4b9b-b2bd-2aa433ad4d2c}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{a43ca7e3-64fb-41ec-bb9c-bdf860ddc953}">
+		<relationship name="effects">
+			<destination>{42bb4b28-1081-4b83-8440-91b6ea496480}</destination>
+			<destination>{d83074af-a89f-4d69-a06e-eafc09077981}</destination>
+			<destination>{d5175113-3556-4278-89e4-d9d5de222844}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{7bd1492d-b376-493b-bb96-bccadfa1e018}">
+		<property name="surroundPanDirection">
+			<value>1.68470311</value>
+		</property>
+		<property name="surroundPanExtent">
+			<value>49.5285416</value>
+		</property>
+		<property name="overridingOutputFormat">
+			<value>1</value>
+		</property>
+	</object>
+	<object class="LowpassSimpleEffect" id="{42bb4b28-1081-4b83-8440-91b6ea496480}">
+		<property name="cutoff">
+			<value>22000</value>
+		</property>
+	</object>
+	<object class="MixerSend" id="{d83074af-a89f-4d69-a06e-eafc09077981}">
+		<property name="level">
+			<value>0</value>
+		</property>
+		<property name="inputFormat">
+			<value>2</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{b06ac3ba-dfb7-4d39-aefb-ffd01f7514a2}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusFader" id="{d5175113-3556-4278-89e4-d9d5de222844}" />
+</objects>

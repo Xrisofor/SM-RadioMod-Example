@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{b686feb1-864b-40cd-a44e-cb6f796530dd}">
+		<property name="name">
+			<value>beam_distance</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{9e14d4e5-adb1-41a3-9eb3-7f666af1ff94}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{9e14d4e5-adb1-41a3-9eb3-7f666af1ff94}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

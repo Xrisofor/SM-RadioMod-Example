@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{f694006a-eb50-40e9-8052-696f3916fa3a}">
+		<property name="name">
+			<value>strSpinDirection</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{1270f4a3-2d95-4035-a880-fe9581fb09b7}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{1270f4a3-2d95-4035-a880-fe9581fb09b7}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>forwards</value>
+			<value>backwards</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

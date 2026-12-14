@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{e04d2c36-91bd-4981-b883-d225ead6c311}">
+		<property name="name">
+			<value>glowstick</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{d9a744ca-d4d5-4efd-af1a-dd945a810371}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{93c8a927-dd15-4a01-97e5-a51d8a1d6ba4}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{6261e3bb-99c3-42d2-bd65-0333549b83c8}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{d9a744ca-d4d5-4efd-af1a-dd945a810371}">
+		<relationship name="effects">
+			<destination>{ef630cfb-3a0f-40cd-92cb-46f70cb4c0ac}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{93c8a927-dd15-4a01-97e5-a51d8a1d6ba4}" />
+	<object class="MixerBusFader" id="{ef630cfb-3a0f-40cd-92cb-46f70cb4c0ac}" />
+</objects>

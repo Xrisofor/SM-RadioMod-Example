@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{1f018f30-ce6e-4512-a9b9-61b3a422f751}">
+		<property name="name">
+			<value>minehub</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{f3fb0dec-cdd2-4068-a501-351cfd882d08}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{aa91ed8b-da9a-4858-b86f-91e631b687d5}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{d3b8b776-3c8d-4634-bd57-fc3af51aacd1}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{f3fb0dec-cdd2-4068-a501-351cfd882d08}">
+		<relationship name="effects">
+			<destination>{381582a6-5b0b-4863-b7ed-266282981cc1}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{aa91ed8b-da9a-4858-b86f-91e631b687d5}" />
+	<object class="MixerBusFader" id="{381582a6-5b0b-4863-b7ed-266282981cc1}" />
+</objects>

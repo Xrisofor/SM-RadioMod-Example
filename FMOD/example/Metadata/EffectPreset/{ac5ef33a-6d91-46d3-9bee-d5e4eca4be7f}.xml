@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EffectPreset" id="{ac5ef33a-6d91-46d3-9bee-d5e4eca4be7f}">
+		<property name="name">
+			<value>Tremolo challenge ball</value>
+		</property>
+		<relationship name="folder">
+			<destination>{edae4d19-5b07-00b3-09fd-ff2d6fee5f96}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{db47610f-8bbb-41e2-ac32-59b5c7526ffb}</destination>
+		</relationship>
+	</object>
+	<object class="TremoloEffect" id="{db47610f-8bbb-41e2-ac32-59b5c7526ffb}">
+		<property name="duty">
+			<value>0.505000055</value>
+		</property>
+		<property name="phase">
+			<value>0.515000045</value>
+		</property>
+		<relationship name="automators">
+			<destination>{0a29333f-db17-4d20-88fa-5caa42e70653}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{0a29333f-db17-4d20-88fa-5caa42e70653}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>frequency</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{47fb2740-d0ce-4eee-bb34-2146f55e2f25}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationCurve" id="{47fb2740-d0ce-4eee-bb34-2146f55e2f25}">
+		<relationship name="parameter">
+			<destination>{e5da86c8-45c2-444d-be80-292e89cfd0e9}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{e7a8e0b3-067a-40a7-8b6c-91c37bd18639}</destination>
+			<destination>{84e26224-59e8-42a4-a872-50dd984ba250}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationPoint" id="{e7a8e0b3-067a-40a7-8b6c-91c37bd18639}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>1.43289471</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.448245168</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{84e26224-59e8-42a4-a872-50dd984ba250}">
+		<property name="position">
+			<value>50</value>
+		</property>
+		<property name="value">
+			<value>20</value>
+		</property>
+	</object>
+</objects>

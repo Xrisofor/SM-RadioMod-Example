@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EffectPreset" id="{60c9ec60-d434-0736-13d0-71831e07e336}">
+		<property name="name">
+			<value>rev send vehicle</value>
+		</property>
+		<relationship name="folder">
+			<destination>{edae4d19-5b07-00b3-09fd-ff2d6fee5f96}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{5faf2399-db10-45f5-9200-7074129b3a39}</destination>
+		</relationship>
+	</object>
+	<object class="MixerSend" id="{5faf2399-db10-45f5-9200-7074129b3a39}">
+		<property name="level">
+			<value>-60</value>
+		</property>
+		<property name="inputFormat">
+			<value>0</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{b06ac3ba-dfb7-4d39-aefb-ffd01f7514a2}</destination>
+		</relationship>
+	</object>
+</objects>

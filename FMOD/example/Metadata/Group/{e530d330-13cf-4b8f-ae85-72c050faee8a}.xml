@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{e530d330-13cf-4b8f-ae85-72c050faee8a}">
+		<property name="name">
+			<value>rolling</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{e89d7512-8bf5-468e-a507-7fbc9fca4bcd}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{42128ccf-c656-4fec-884a-442022e55de2}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{11f8ce2c-855b-47e6-b479-d008768dc112}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{e89d7512-8bf5-468e-a507-7fbc9fca4bcd}">
+		<relationship name="effects">
+			<destination>{319653a0-fe6b-4c8e-9d2f-75edc2f2a10a}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{42128ccf-c656-4fec-884a-442022e55de2}" />
+	<object class="MixerBusFader" id="{319653a0-fe6b-4c8e-9d2f-75edc2f2a10a}" />
+</objects>

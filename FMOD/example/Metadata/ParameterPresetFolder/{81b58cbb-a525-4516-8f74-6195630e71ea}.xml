@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{81b58cbb-a525-4516-8f74-6195630e71ea}">
+        <property name="name">
+            <value>wind</value>
+        </property>
+        <relationship name="folder">
+            <destination>{90ddce4a-2c4c-4592-9f21-5b649b728388}</destination>
+        </relationship>
+    </object>
+</objects>

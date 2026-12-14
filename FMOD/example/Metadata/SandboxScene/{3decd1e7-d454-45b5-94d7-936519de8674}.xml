@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="SandboxScene" id="{3decd1e7-d454-45b5-94d7-936519de8674}">
+		<property name="name">
+			<value>Drillbot music</value>
+		</property>
+		<relationship name="folder">
+			<destination>{f152c96f-e920-4192-84bc-1a9eebaee862}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{c9386dc2-e737-47ba-b107-c0544f893ccd}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{1d895f21-62b5-4dc5-a18d-72d69793f6b2}</destination>
+		</relationship>
+		<relationship name="emitters">
+			<destination>{25238b99-953e-40bc-968d-e11911b17ff6}</destination>
+			<destination>{c40f7640-6fbf-44f5-b70d-f8bdeb12384a}</destination>
+		</relationship>
+	</object>
+	<object class="MarkerTrack" id="{c9386dc2-e737-47ba-b107-c0544f893ccd}" />
+	<object class="Timeline" id="{1d895f21-62b5-4dc5-a18d-72d69793f6b2}" />
+	<object class="SandboxEmitter" id="{25238b99-953e-40bc-968d-e11911b17ff6}">
+		<property name="positionX">
+			<value>-0.425000012</value>
+		</property>
+		<property name="positionZ">
+			<value>0.200000003</value>
+		</property>
+		<property name="rotationY">
+			<value>-59.0362434</value>
+		</property>
+		<relationship name="event">
+			<destination>{7b748418-948e-469b-b775-78ef883166fb}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{c40f7640-6fbf-44f5-b70d-f8bdeb12384a}">
+		<property name="positionX">
+			<value>-0.0250000283</value>
+		</property>
+		<property name="positionZ">
+			<value>0.125</value>
+		</property>
+		<property name="rotationY">
+			<value>63.3161316</value>
+		</property>
+		<relationship name="event">
+			<destination>{2efd5f5f-5990-47a7-8f16-2e9a73d04d99}</destination>
+		</relationship>
+	</object>
+</objects>

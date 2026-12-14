@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{5d244f5d-ba66-4dee-adb8-24b0e1b4173a}">
+		<property name="name">
+			<value>smelter</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{5cfac366-cf8d-4c31-a603-3485774dd27e}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{c47a5959-f2a8-4f60-b657-02ceb5b83666}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{d3b8b776-3c8d-4634-bd57-fc3af51aacd1}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{5cfac366-cf8d-4c31-a603-3485774dd27e}">
+		<relationship name="effects">
+			<destination>{24a1451d-d0cd-45c0-a89e-db0d6868fcef}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{c47a5959-f2a8-4f60-b657-02ceb5b83666}" />
+	<object class="MixerBusFader" id="{24a1451d-d0cd-45c0-a89e-db0d6868fcef}" />
+</objects>

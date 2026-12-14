@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{449b77f8-1dd0-4c3f-b762-f4156031a117}">
+		<property name="name">
+			<value>impact</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{8c8835a9-c847-4e5e-a7cb-3a35afd2d488}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{8c8835a9-c847-4e5e-a7cb-3a35afd2d488}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="seekSpeed">
+			<value>25</value>
+		</property>
+	</object>
+</objects>

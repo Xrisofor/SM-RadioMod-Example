@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{359ade8e-1cc6-42bb-ac6d-b72bb8250221}">
+        <property name="name">
+            <value>phaserhorn</value>
+        </property>
+        <relationship name="folder">
+            <destination>{e5733926-69dc-4d1e-9c62-6b8cf692c382}</destination>
+        </relationship>
+    </object>
+</objects>

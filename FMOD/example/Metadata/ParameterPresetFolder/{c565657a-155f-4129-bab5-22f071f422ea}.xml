@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{c565657a-155f-4129-bab5-22f071f422ea}">
+        <property name="name">
+            <value>sg_fire</value>
+        </property>
+        <relationship name="folder">
+            <destination>{41f23802-00a1-4737-a866-22f91149fb04}</destination>
+        </relationship>
+    </object>
+</objects>

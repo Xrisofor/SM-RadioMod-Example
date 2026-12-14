@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="Snapshot" id="{36238674-0a85-4b88-8c6a-a98ca704c3cb}">
+        <property name="name">
+            <value>headphones</value>
+        </property>
+        <property name="outputFormat">
+            <value>2</value>
+        </property>
+        <relationship name="mixer">
+            <destination>{67e50948-85ce-46b8-a939-c1b1466624d4}</destination>
+        </relationship>
+        <relationship name="automatableProperties">
+            <destination>{18ce1a14-9ca1-4c27-bad0-280f4100747c}</destination>
+        </relationship>
+        <relationship name="markerTracks">
+            <destination>{9a18dbfe-4cc0-4de7-9b1f-28c0fc3176cf}</destination>
+        </relationship>
+        <relationship name="timeline">
+            <destination>{f398ce1c-6210-4a27-9249-7d4deeb6f252}</destination>
+        </relationship>
+        <relationship name="snapshotMasterTrack">
+            <destination>{80a536e6-c1b1-4652-bd34-9d1ad4711198}</destination>
+        </relationship>
+        <relationship name="snapshotTracks">
+            <destination>{6c8e46ed-bfa9-48a2-8cbb-3f81b749aa42}</destination>
+            <destination>{197d9209-5b5f-4801-88d8-bd7e5ee3e900}</destination>
+            <destination>{36ed06d2-2e37-4d36-939e-309135a1917a}</destination>
+            <destination>{4ee72056-9695-464c-97c7-5c989b425c43}</destination>
+        </relationship>
+    </object>
+    <object class="EventAutomatableProperties" id="{18ce1a14-9ca1-4c27-bad0-280f4100747c}">
+        <property name="voiceStealing">
+            <value>2</value>
+        </property>
+    </object>
+    <object class="MarkerTrack" id="{9a18dbfe-4cc0-4de7-9b1f-28c0fc3176cf}"/>
+    <object class="Timeline" id="{f398ce1c-6210-4a27-9249-7d4deeb6f252}"/>
+    <object class="SnapshotMasterTrack" id="{80a536e6-c1b1-4652-bd34-9d1ad4711198}"/>
+    <object class="SnapshotTrack" id="{6c8e46ed-bfa9-48a2-8cbb-3f81b749aa42}">
+        <relationship name="mixerStrip">
+            <destination>{32d80a7c-3604-4be7-add9-6c4ba152c0ec}</destination>
+        </relationship>
+    </object>
+    <object class="SnapshotTrack" id="{197d9209-5b5f-4801-88d8-bd7e5ee3e900}">
+        <relationship name="mixerStrip">
+            <destination>{0ce1ea64-9822-4994-a8fe-69475656c28e}</destination>
+        </relationship>
+    </object>
+    <object class="SnapshotTrack" id="{36ed06d2-2e37-4d36-939e-309135a1917a}">
+        <relationship name="mixerStrip">
+            <destination>{63fef76a-51a7-42e2-b12f-328c823f1820}</destination>
+        </relationship>
+    </object>
+    <object class="SnapshotTrack" id="{4ee72056-9695-464c-97c7-5c989b425c43}">
+        <relationship name="mixerStrip">
+            <destination>{fb5a7307-9189-40ab-a3c7-eb438622e3ac}</destination>
+        </relationship>
+    </object>
+</objects>

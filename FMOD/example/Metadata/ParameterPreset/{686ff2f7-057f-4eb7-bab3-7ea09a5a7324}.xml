@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{686ff2f7-057f-4eb7-bab3-7ea09a5a7324}">
+		<property name="name">
+			<value>pitch</value>
+		</property>
+		<relationship name="folder">
+			<destination>{359ade8e-1cc6-42bb-ac6d-b72bb8250221}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{0fa0fe4b-1dcf-4d15-a0a9-0ad1aad0f65f}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{0fa0fe4b-1dcf-4d15-a0a9-0ad1aad0f65f}">
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

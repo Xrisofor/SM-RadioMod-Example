@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{1e611cae-eb2b-43cc-8dd1-474240f55863}">
+		<property name="name">
+			<value>on_contact</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{341d9217-9aae-4e64-bce9-c77b47fc59f5}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{341d9217-9aae-4e64-bce9-c77b47fc59f5}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{1d046044-13a6-439b-97bc-62f99e089b5b}</destination>
+		</relationship>
+	</object>
+	<object class="RandomizerModulator" id="{1d046044-13a6-439b-97bc-62f99e089b5b}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+	</object>
+</objects>

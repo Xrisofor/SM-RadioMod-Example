@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{31f25679-824f-4d93-9bce-bed605bdd9d4}">
+		<property name="name">
+			<value>floatRoomVolume</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{16784634-5166-4b6d-910c-82b1fe471dd7}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{16784634-5166-4b6d-910c-82b1fe471dd7}">
+		<property name="maximum">
+			<value>150</value>
+		</property>
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>150</value>
+		</property>
+		<property name="seekSpeedDescending">
+			<value>1.5</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

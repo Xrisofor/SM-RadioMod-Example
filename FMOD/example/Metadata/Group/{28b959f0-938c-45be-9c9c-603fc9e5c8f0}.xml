@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{28b959f0-938c-45be-9c9c-603fc9e5c8f0}">
+		<property name="name">
+			<value>weldtool</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{4213d775-4467-405e-80e3-81f0fa7874d0}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{bfc9891e-637a-4a4e-8408-05ecb319f028}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{6261e3bb-99c3-42d2-bd65-0333549b83c8}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{4213d775-4467-405e-80e3-81f0fa7874d0}">
+		<relationship name="effects">
+			<destination>{f0fc1b05-965d-4075-a7f0-3a2d049e375d}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{bfc9891e-637a-4a4e-8408-05ecb319f028}" />
+	<object class="MixerBusFader" id="{f0fc1b05-965d-4075-a7f0-3a2d049e375d}" />
+</objects>

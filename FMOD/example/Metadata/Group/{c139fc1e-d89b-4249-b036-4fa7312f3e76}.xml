@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{c139fc1e-d89b-4249-b036-4fa7312f3e76}">
+		<property name="name">
+			<value>diegetic music</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{1552e7e1-f550-4dd9-a1bf-18f82ffdfe50}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{6d5978e2-9caa-4cf6-8ea1-32b3e526092e}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{fb5a7307-9189-40ab-a3c7-eb438622e3ac}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{1552e7e1-f550-4dd9-a1bf-18f82ffdfe50}">
+		<relationship name="effects">
+			<destination>{dea131ba-a3d6-4c3a-86ac-ffa2201da051}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{6d5978e2-9caa-4cf6-8ea1-32b3e526092e}" />
+	<object class="MixerBusFader" id="{dea131ba-a3d6-4c3a-86ac-ffa2201da051}" />
+</objects>

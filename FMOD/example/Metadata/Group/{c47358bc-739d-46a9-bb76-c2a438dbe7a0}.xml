@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{c47358bc-739d-46a9-bb76-c2a438dbe7a0}">
+		<property name="name">
+			<value>sawtable</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{a71c6dd8-ff3b-4175-bb4e-2a85fe4012b5}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{c04c5d1b-b1ef-46a0-a058-38b4f5770918}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{91c57839-598c-469d-83d9-cfa93c5088b3}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{a71c6dd8-ff3b-4175-bb4e-2a85fe4012b5}">
+		<relationship name="effects">
+			<destination>{c9f88f28-c7ae-47c0-a747-d4eccda7a68a}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{c04c5d1b-b1ef-46a0-a058-38b4f5770918}" />
+	<object class="MixerBusFader" id="{c9f88f28-c7ae-47c0-a747-d4eccda7a68a}" />
+</objects>

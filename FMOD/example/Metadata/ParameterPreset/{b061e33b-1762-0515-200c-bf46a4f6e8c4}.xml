@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{b061e33b-1762-0515-200c-bf46a4f6e8c4}">
+		<property name="name">
+			<value>wind</value>
+		</property>
+		<relationship name="folder">
+			<destination>{5f0f993f-21ed-4934-a814-87011784d6af}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{f065259b-9fe8-4612-97af-7cfc567d2b65}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{f065259b-9fe8-4612-97af-7cfc567d2b65}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="seekSpeed">
+			<value>1</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

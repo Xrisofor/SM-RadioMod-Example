@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{3e3e5e3c-afec-44da-9c7b-368d845576b9}">
+		<property name="name">
+			<value>glowgorp</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{75103f66-dece-4353-9a37-cf20178ac996}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{8c5f14da-754d-4615-85fd-8d362224f2ab}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{ea9ad09a-58e7-47f3-aa72-ee1c3f413878}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{75103f66-dece-4353-9a37-cf20178ac996}">
+		<relationship name="effects">
+			<destination>{7323408e-9753-4fd9-b0cb-1f859c5cedce}</destination>
+			<destination>{26c451dc-ab25-4a28-a4de-4c0b698f0f19}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{8c5f14da-754d-4615-85fd-8d362224f2ab}" />
+	<object class="MixerSend" id="{7323408e-9753-4fd9-b0cb-1f859c5cedce}">
+		<property name="level">
+			<value>-13.5</value>
+		</property>
+		<property name="inputFormat">
+			<value>0</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{1925a3e4-aa4f-4545-9733-aad07bc0cfdd}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusFader" id="{26c451dc-ab25-4a28-a4de-4c0b698f0f19}" />
+</objects>

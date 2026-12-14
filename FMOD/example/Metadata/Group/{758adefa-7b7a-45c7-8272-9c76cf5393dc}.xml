@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{758adefa-7b7a-45c7-8272-9c76cf5393dc}">
+		<property name="name">
+			<value>axobot</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{70775074-8adc-4f84-b1b1-4db33c55a8a7}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{544a7cfc-e6b9-43db-945b-ec7cfbfda373}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{91c57839-598c-469d-83d9-cfa93c5088b3}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{70775074-8adc-4f84-b1b1-4db33c55a8a7}">
+		<relationship name="effects">
+			<destination>{f6e2b005-a682-4147-b7b9-841738c8bf28}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{544a7cfc-e6b9-43db-945b-ec7cfbfda373}" />
+	<object class="MixerBusFader" id="{f6e2b005-a682-4147-b7b9-841738c8bf28}" />
+</objects>

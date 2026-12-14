@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{7cb8df57-93ff-42f9-91b7-38a72dc26b9f}">
+		<property name="name">
+			<value>bankDummy</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{4dc4f2e7-a54f-4e4e-9a68-848be44e341a}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{4dc4f2e7-a54f-4e4e-9a68-848be44e341a}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="seekSpeed">
+			<value>0.87999999523162842</value>
+		</property>
+		<property name="seekSpeedDescending">
+			<value>0.65999996662139893</value>
+		</property>
+		<property name="seekSpeedAsymmetric">
+			<value>true</value>
+		</property>
+		<relationship name="automators">
+			<destination>{d104fbbf-00b2-4611-aa9a-67ad174324ba}</destination>
+		</relationship>
+		<relationship name="modulators">
+			<destination>{b1b788f5-7234-4816-b66f-16832d2e1cd5}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{d104fbbf-00b2-4611-aa9a-67ad174324ba}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>cursorPosition</value>
+		</property>
+	</object>
+	<object class="SidechainModulator" id="{b1b788f5-7234-4816-b66f-16832d2e1cd5}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="amount">
+			<value>100</value>
+		</property>
+		<property name="attackTime">
+			<value>13</value>
+		</property>
+		<property name="minimumThreshold">
+			<value>-80</value>
+		</property>
+		<property name="maximumThreshold">
+			<value>-68</value>
+		</property>
+	</object>
+</objects>

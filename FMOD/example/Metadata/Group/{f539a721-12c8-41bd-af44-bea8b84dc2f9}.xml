@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{f539a721-12c8-41bd-af44-bea8b84dc2f9}">
+		<property name="name">
+			<value>fire extinguisher</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{8c14c5ed-e534-4074-8455-4bf6393f1bf4}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{f6577a3d-4353-4de7-86c0-c10a6a8952a6}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{6261e3bb-99c3-42d2-bd65-0333549b83c8}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{8c14c5ed-e534-4074-8455-4bf6393f1bf4}">
+		<relationship name="effects">
+			<destination>{c7741c7d-b18f-4919-9c55-88683a257af4}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{f6577a3d-4353-4de7-86c0-c10a6a8952a6}" />
+	<object class="MixerBusFader" id="{c7741c7d-b18f-4919-9c55-88683a257af4}" />
+</objects>

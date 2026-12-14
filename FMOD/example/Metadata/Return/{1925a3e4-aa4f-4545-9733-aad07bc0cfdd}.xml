@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerReturn" id="{1925a3e4-aa4f-4545-9733-aad07bc0cfdd}">
+		<property name="volume">
+			<value>-80</value>
+		</property>
+		<property name="name">
+			<value>waterboost</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{8962b9f0-27a3-43b9-bb7f-3285e434faf6}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{81a0ea17-7358-47a3-9e10-cb4c672f5efb}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{fb5a7307-9189-40ab-a3c7-eb438622e3ac}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{8962b9f0-27a3-43b9-bb7f-3285e434faf6}">
+		<relationship name="effects">
+			<destination>{df97f632-83f3-4410-9f17-9f1b6387fa67}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{81a0ea17-7358-47a3-9e10-cb4c672f5efb}" />
+	<object class="MixerBusFader" id="{df97f632-83f3-4410-9f17-9f1b6387fa67}" />
+</objects>

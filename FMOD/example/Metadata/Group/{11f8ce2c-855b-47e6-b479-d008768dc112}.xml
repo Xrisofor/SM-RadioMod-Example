@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{11f8ce2c-855b-47e6-b479-d008768dc112}">
+		<property name="name">
+			<value>collisions</value>
+		</property>
+		<property name="maxInstances">
+			<value>50</value>
+		</property>
+		<property name="instanceStealing">
+			<value>1</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{bd26b468-5774-43c8-9344-b3bc702a9e69}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{52d8de36-fa14-43ef-9527-5fafaf543ee1}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{fb5a7307-9189-40ab-a3c7-eb438622e3ac}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{bd26b468-5774-43c8-9344-b3bc702a9e69}">
+		<relationship name="effects">
+			<destination>{3398bf92-51b9-46d9-a986-3c3839817ff4}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{52d8de36-fa14-43ef-9527-5fafaf543ee1}" />
+	<object class="MixerBusFader" id="{3398bf92-51b9-46d9-a986-3c3839817ff4}" />
+</objects>

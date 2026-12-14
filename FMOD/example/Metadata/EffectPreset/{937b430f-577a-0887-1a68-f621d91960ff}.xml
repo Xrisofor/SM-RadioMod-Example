@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EffectPreset" id="{937b430f-577a-0887-1a68-f621d91960ff}">
+		<property name="name">
+			<value>FMOD Lowpass Simple (3)</value>
+		</property>
+		<relationship name="folder">
+			<destination>{edae4d19-5b07-00b3-09fd-ff2d6fee5f96}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{ac1d8cf6-585e-4a44-9bb8-f7d6d585b9f0}</destination>
+		</relationship>
+	</object>
+	<object class="LowpassSimpleEffect" id="{ac1d8cf6-585e-4a44-9bb8-f7d6d585b9f0}">
+		<property name="cutoff">
+			<value>950</value>
+		</property>
+		<relationship name="automators">
+			<destination>{9ab219f0-71a2-4673-862c-4065ca89d13b}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{9ab219f0-71a2-4673-862c-4065ca89d13b}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>cutoff</value>
+		</property>
+	</object>
+</objects>

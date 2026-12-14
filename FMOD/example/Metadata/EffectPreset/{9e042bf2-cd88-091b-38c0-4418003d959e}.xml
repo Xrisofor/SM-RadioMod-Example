@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EffectPreset" id="{9e042bf2-cd88-091b-38c0-4418003d959e}">
+		<property name="name">
+			<value>FMOD Spatializer</value>
+		</property>
+		<relationship name="folder">
+			<destination>{edae4d19-5b07-00b3-09fd-ff2d6fee5f96}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{a162e40b-c2ac-4bd8-b910-45ef0ca14c91}</destination>
+		</relationship>
+	</object>
+	<object class="SpatialiserEffect" id="{a162e40b-c2ac-4bd8-b910-45ef0ca14c91}">
+		<property name="overrideRange">
+			<value>true</value>
+		</property>
+	</object>
+</objects>

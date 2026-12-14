@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{0122795b-f8a3-4364-b710-737905022899}">
+		<property name="name">
+			<value>collapse</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{f7fc04a3-de20-45b7-a02a-7d731c9cbb4a}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{2f5f9593-0d9f-41bc-bf1e-95f08a835139}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{11f8ce2c-855b-47e6-b479-d008768dc112}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{f7fc04a3-de20-45b7-a02a-7d731c9cbb4a}">
+		<relationship name="effects">
+			<destination>{22ea0fe4-532d-46c4-be86-9e9ca688a4bc}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{2f5f9593-0d9f-41bc-bf1e-95f08a835139}" />
+	<object class="MixerBusFader" id="{22ea0fe4-532d-46c4-be86-9e9ca688a4bc}" />
+</objects>

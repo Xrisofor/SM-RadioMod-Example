@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{86eee4fc-860a-4cc4-b4d9-ac0ed015aca9}">
+		<property name="name">
+			<value>claygun</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{81eabedf-f1a3-4cae-b3dc-8ce467b3bd03}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{f3e67e4f-f042-4811-80bc-be09f255e009}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{6261e3bb-99c3-42d2-bd65-0333549b83c8}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{81eabedf-f1a3-4cae-b3dc-8ce467b3bd03}">
+		<relationship name="effects">
+			<destination>{a1eb3c94-6177-4d2f-85de-247c3bd93bab}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{f3e67e4f-f042-4811-80bc-be09f255e009}" />
+	<object class="MixerBusFader" id="{a1eb3c94-6177-4d2f-85de-247c3bd93bab}" />
+</objects>

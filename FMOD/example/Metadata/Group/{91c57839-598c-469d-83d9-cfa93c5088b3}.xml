@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{91c57839-598c-469d-83d9-cfa93c5088b3}">
+		<property name="name">
+			<value>craftbots</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{32b2518c-51bb-4fb6-92e4-f093f2571eff}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{37905d71-d2f0-4664-afdf-44c52e52b33f}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{a893a5fd-faf3-4447-b9b0-5bca93206284}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{32b2518c-51bb-4fb6-92e4-f093f2571eff}">
+		<relationship name="effects">
+			<destination>{687298ff-348b-4880-b8c7-fb524b2703d6}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{37905d71-d2f0-4664-afdf-44c52e52b33f}" />
+	<object class="MixerBusFader" id="{687298ff-348b-4880-b8c7-fb524b2703d6}" />
+</objects>

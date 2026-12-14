@@ -1,0 +1,10 @@
+# FMOD Studio
+**.cache/
+**.unsaved/
+**.user/
+
+# macOS
+.DS_Store
+
+# Internal
+.warp/

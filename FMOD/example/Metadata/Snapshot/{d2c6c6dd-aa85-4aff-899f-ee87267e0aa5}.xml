@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Snapshot" id="{d2c6c6dd-aa85-4aff-899f-ee87267e0aa5}">
+		<property name="name">
+			<value>Combat music off</value>
+		</property>
+		<property name="behavior">
+			<value>1</value>
+		</property>
+		<relationship name="mixer">
+			<destination>{67e50948-85ce-46b8-a939-c1b1466624d4}</destination>
+		</relationship>
+		<relationship name="automatableProperties">
+			<destination>{e84a0388-fa3b-4e4e-a6b5-888fad4e54af}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{bdc7fae2-1e88-49d8-8c16-5dfc33058bb8}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{25b1d741-e8be-4b02-9249-5dd59c14e95f}</destination>
+		</relationship>
+		<relationship name="snapshotMasterTrack">
+			<destination>{da85a675-12a7-4986-896f-6f4509507f42}</destination>
+		</relationship>
+		<relationship name="snapshotProperties">
+			<destination>{e5c169a7-e562-4ae1-ba44-6104ba7e8308}</destination>
+		</relationship>
+		<relationship name="snapshotTracks">
+			<destination>{bca891f8-6cde-4021-8b35-c44ba662b947}</destination>
+		</relationship>
+	</object>
+	<object class="EventAutomatableProperties" id="{e84a0388-fa3b-4e4e-a6b5-888fad4e54af}">
+		<property name="maxVoices">
+			<value>1</value>
+		</property>
+	</object>
+	<object class="MarkerTrack" id="{bdc7fae2-1e88-49d8-8c16-5dfc33058bb8}" />
+	<object class="Timeline" id="{25b1d741-e8be-4b02-9249-5dd59c14e95f}" />
+	<object class="SnapshotMasterTrack" id="{da85a675-12a7-4986-896f-6f4509507f42}" />
+	<object class="SnapshotProperty" id="{e5c169a7-e562-4ae1-ba44-6104ba7e8308}">
+		<property name="propertyName">
+			<value>volume</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+		<relationship name="automatableObject">
+			<destination>{164816cb-cb6f-49b7-8404-6346df83d00c}</destination>
+		</relationship>
+	</object>
+	<object class="SnapshotTrack" id="{bca891f8-6cde-4021-8b35-c44ba662b947}">
+		<relationship name="mixerStrip">
+			<destination>{164816cb-cb6f-49b7-8404-6346df83d00c}</destination>
+		</relationship>
+	</object>
+</objects>

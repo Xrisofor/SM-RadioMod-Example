@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{40910c19-35d4-48b4-a199-c8a637c83505}">
+		<property name="name">
+			<value>amb_day_night</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{baa32d63-446e-439a-92a3-fc1db11efeab}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{baa32d63-446e-439a-92a3-fc1db11efeab}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="seekSpeed">
+			<value>0.55000001192092896</value>
+		</property>
+	</object>
+</objects>

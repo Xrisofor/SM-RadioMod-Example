@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{9d29f64e-0c4e-4889-8e6f-c2347b70d38c}">
+        <property name="name">
+            <value>impact_vehicle</value>
+        </property>
+        <relationship name="folder">
+            <destination>{61c83a49-a0df-4536-8d53-972e512e91cd}</destination>
+        </relationship>
+    </object>
+</objects>

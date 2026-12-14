@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{894cf40f-180f-4516-9f99-b81694ae9c7b}">
+		<property name="name">
+			<value>2D weather</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{5ff8fc1e-ef4e-410c-b5b2-216dbb2fa396}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{4f7015d3-36ec-4920-bc91-a70ead01d74f}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{32d80a7c-3604-4be7-add9-6c4ba152c0ec}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{5ff8fc1e-ef4e-410c-b5b2-216dbb2fa396}">
+		<relationship name="effects">
+			<destination>{dcf7de09-cfa3-4e56-8228-c7cb56a74609}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{4f7015d3-36ec-4920-bc91-a70ead01d74f}" />
+	<object class="MixerBusFader" id="{dcf7de09-cfa3-4e56-8228-c7cb56a74609}" />
+</objects>

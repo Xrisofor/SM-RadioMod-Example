@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{79be3630-4a64-49a3-9548-2df42ca4b1c1}">
+        <property name="name">
+            <value>radio</value>
+        </property>
+        <relationship name="folder">
+            <destination>{85aeb092-5143-49fa-b0c1-9ac9d57918a3}</destination>
+        </relationship>
+    </object>
+</objects>

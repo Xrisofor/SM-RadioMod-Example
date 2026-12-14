@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.01.10.00">
+    <object class="ParameterPresetFolder" id="{f7d55d3e-07a5-471e-a324-611b513d40d5}">
+        <property name="name">
+            <value>sledgehammer_swing</value>
+        </property>
+        <relationship name="folder">
+            <destination>{85aeb092-5143-49fa-b0c1-9ac9d57918a3}</destination>
+        </relationship>
+    </object>
+</objects>

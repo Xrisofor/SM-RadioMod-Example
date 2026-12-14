@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{f1dac4ea-5674-4305-9415-048521eb0c9a}">
+		<property name="name">
+			<value>mine hub</value>
+		</property>
+		<relationship name="automators">
+			<destination>{94732616-2dab-496c-895e-e546d187e5a9}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{57ef0fab-627f-46e1-b6ce-a6bd8f48eaa0}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{1a87e1f4-bb1f-4b0f-8048-3f3d3a5213c6}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{2826f4af-2ed9-4c90-bf6d-7776a6b61145}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{94732616-2dab-496c-895e-e546d187e5a9}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>volume</value>
+		</property>
+	</object>
+	<object class="MixerBusEffectChain" id="{57ef0fab-627f-46e1-b6ce-a6bd8f48eaa0}">
+		<relationship name="effects">
+			<destination>{fd4afa46-ae43-402f-8c69-b8784f44fd83}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{1a87e1f4-bb1f-4b0f-8048-3f3d3a5213c6}" />
+	<object class="MixerBusFader" id="{fd4afa46-ae43-402f-8c69-b8784f44fd83}" />
+</objects>

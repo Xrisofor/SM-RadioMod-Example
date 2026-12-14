@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{df12637c-5d24-49d5-9382-e96e43fe9d7e}">
+		<property name="volume">
+			<value>-80</value>
+		</property>
+		<property name="name">
+			<value>underwater</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{c94be89d-dbea-4a15-a549-b17dc297d903}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{779a8c51-af89-45c1-b841-064253fa2e7d}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{fb5a7307-9189-40ab-a3c7-eb438622e3ac}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{c94be89d-dbea-4a15-a549-b17dc297d903}">
+		<relationship name="effects">
+			<destination>{4a348849-38ad-4757-8ed1-40fb15fa2868}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{779a8c51-af89-45c1-b841-064253fa2e7d}" />
+	<object class="MixerBusFader" id="{4a348849-38ad-4757-8ed1-40fb15fa2868}" />
+</objects>

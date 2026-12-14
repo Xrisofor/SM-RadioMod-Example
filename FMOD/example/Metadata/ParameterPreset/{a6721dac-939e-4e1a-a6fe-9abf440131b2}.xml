@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{a6721dac-939e-4e1a-a6fe-9abf440131b2}">
+		<property name="name">
+			<value>tree_creaking</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e51150d0-d5ee-099f-09bb-3ec6dfa4c0fc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{d61d3e54-c9f1-47c5-97e1-706353bb9df9}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{d61d3e54-c9f1-47c5-97e1-706353bb9df9}">
+		<property name="minimum">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>4</value>
+		</property>
+		<property name="initialValue">
+			<value>1</value>
+		</property>
+	</object>
+</objects>

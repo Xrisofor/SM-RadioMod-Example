@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{0172ade6-8810-499b-b2d9-bd61a1611282}">
+		<property name="volume">
+			<value>-3.5</value>
+		</property>
+		<property name="name">
+			<value>farmer</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{28e96951-70cd-4eb8-8bd1-f8bb83656d49}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{5979ae67-2637-4eae-9537-79c8e594f135}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{60c5a761-cd0f-48b0-9fb7-a730c26e726b}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{28e96951-70cd-4eb8-8bd1-f8bb83656d49}">
+		<relationship name="effects">
+			<destination>{846b32f0-6f70-4cea-90ec-bb59a62c2d20}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{5979ae67-2637-4eae-9537-79c8e594f135}" />
+	<object class="MixerBusFader" id="{846b32f0-6f70-4cea-90ec-bb59a62c2d20}" />
+</objects>

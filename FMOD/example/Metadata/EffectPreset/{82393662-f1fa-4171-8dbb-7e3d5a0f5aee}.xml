@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EffectPreset" id="{82393662-f1fa-4171-8dbb-7e3d5a0f5aee}">
+		<property name="name">
+			<value>phys_energy gain</value>
+		</property>
+		<relationship name="folder">
+			<destination>{edae4d19-5b07-00b3-09fd-ff2d6fee5f96}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{47a6e5ef-0871-450e-ae61-2f945f791772}</destination>
+		</relationship>
+	</object>
+	<object class="GainEffect" id="{47a6e5ef-0871-450e-ae61-2f945f791772}">
+		<relationship name="automators">
+			<destination>{19f47bf7-1f86-4be3-9502-2feddd81d08a}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{19f47bf7-1f86-4be3-9502-2feddd81d08a}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>gain</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{1e40d427-b556-4f87-98d5-807fd665f0a8}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationCurve" id="{1e40d427-b556-4f87-98d5-807fd665f0a8}">
+		<relationship name="parameter">
+			<destination>{a4b5b74d-86c9-4bd8-983c-7146863f7f0b}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{1aa65fff-deaf-45a8-a600-03e9a2326100}</destination>
+			<destination>{d36e906d-0862-4db8-a1ac-1ee40c234cbe}</destination>
+			<destination>{ae5bdee6-237c-4a3c-ac09-3ad0ab0edc78}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationPoint" id="{1aa65fff-deaf-45a8-a600-03e9a2326100}">
+		<property name="position">
+			<value>500</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{d36e906d-0862-4db8-a1ac-1ee40c234cbe}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.108501576</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{ae5bdee6-237c-4a3c-ac09-3ad0ab0edc78}">
+		<property name="position">
+			<value>0.01</value>
+		</property>
+		<property name="value">
+			<value>-6</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.918389022</value>
+		</property>
+	</object>
+</objects>
