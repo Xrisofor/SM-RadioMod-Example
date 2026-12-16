@@ -1,12 +1,16 @@
 {
    "Example_Playlist_Luke_Bergs_Tropical_Soul" : {
+      "parameterList": {
+         "volume": 1.0
+      },
       "effectList" : [
          {
            "audio" :
 				[
 					"event:/music/luke_bergs_tropical_soul"
 				],
-				"type" : "audio"
+				"type" : "audio",
+            "parameters": [ "volume" ]
          }
       ]
    }
