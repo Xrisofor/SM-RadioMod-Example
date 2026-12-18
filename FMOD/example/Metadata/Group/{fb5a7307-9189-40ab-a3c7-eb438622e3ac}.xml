@@ -45,7 +45,7 @@
 			<value>0</value>
 		</property>
 		<property name="inputFormat">
-			<value>2</value>
+			<value>0</value>
 		</property>
 		<relationship name="mixerReturn">
 			<destination>{b06ac3ba-dfb7-4d39-aefb-ffd01f7514a2}</destination>

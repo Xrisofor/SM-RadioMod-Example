@@ -1,7 +1,11 @@
+# Game
+Cache
+
 # FMOD Studio
 **.cache/
 **.unsaved/
 **.user/
+FMOD/**/Build/**
 
 # macOS
 .DS_Store

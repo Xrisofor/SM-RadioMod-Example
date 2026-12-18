@@ -90,8 +90,11 @@ def main():
                 "-v", "error",
                 overwrite_flag,
                 "-i", str(file.resolve()),
+                "-map", "0:a:0",
+                "-vn",
                 "-c:a", "libvorbis",
                 "-q:a", args.quality,
+                "-map_metadata", "-1",
                 str(output_file.resolve())
             ]
             
